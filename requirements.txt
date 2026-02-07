@@ -1,0 +1,12 @@
+# Core dependencies (no external packages required for basic usage)
+# Python 3.10+ standard library provides everything needed.
+
+# Optional dependencies:
+# PyYAML - for loading YAML configuration files
+PyYAML>=6.0
+
+# pytest - for running tests
+pytest>=7.0
+
+# scipy - required only for Nelson-Siegel-Svensson model fitting
+# scipy>=1.10.0
